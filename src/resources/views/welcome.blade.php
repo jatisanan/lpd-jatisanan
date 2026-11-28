@@ -26,21 +26,21 @@
             'logo' => 'https://lh3.googleusercontent.com/d/1NNCWV7G8AdonN7TKJDbZXtl9zBKt2hVT',
             'category' => 'PENDALAMAN ILMU AGAMA',
         ],
-        [
+                [
             'number' => '03',
-            'short' => 'SMP Al Jumhuri',
-            'desc' => 'Pendidikan menengah pertama yang memadukan kurikulum nasional dengan nilai-nilai pesantren untuk membentuk generasi cerdas dan berkarakter.',
-            'url' => 'https://smp.jatisanan.my.id',
-            'logo' => 'https://lh3.googleusercontent.com/d/1NMplWA0l56AxXkgyZPE9G9jdTUmwB9dh',
-            'category' => 'PENDIDIKAN MENENGAH PERTAMA',
-        ],
-        [
-            'number' => '04',
             'short' => 'SMA Al Jumhuri',
             'desc' => 'Mempersiapkan generasi unggul melalui penguatan akademik, keagamaan, dan keterampilan untuk menghadapi tantangan masa depan.',
             'url' => 'https://sma.jatisanan.my.id',
             'logo' => 'https://lh3.googleusercontent.com/d/1KVrNkqNnPktA_F7QKbIV5tYEvHcbH9Yp',
             'category' => 'PENDIDIKAN MENENGAH ATAS',
+        ],
+        [
+            'number' => '04',
+            'short' => 'SMP Al Jumhuri',
+            'desc' => 'Pendidikan menengah pertama yang memadukan kurikulum nasional dengan nilai-nilai pesantren untuk membentuk generasi cerdas dan berkarakter.',
+            'url' => 'https://smp.jatisanan.my.id',
+            'logo' => 'https://lh3.googleusercontent.com/d/1NMplWA0l56AxXkgyZPE9G9jdTUmwB9dh',
+            'category' => 'PENDIDIKAN MENENGAH PERTAMA',
         ],
     ];
 
